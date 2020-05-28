@@ -1,5 +1,5 @@
-## Robot models:
-Franka Arm
-ReFlex Hand 
-Frankenstein
+## Robot models:  
+[[Franka Panda Arm]]  
+[[ReFlex Hand]]  
+[[Frankenstein]]    
 
