@@ -1,1 +1,1 @@
-Panda arm with its gripper detached, and ReFlex Hand attached on its place.
+[[Franka Panda Arm]] with its gripper detached, and ReFlex Hand attached on its place.
