@@ -1,6 +1,10 @@
 # ReFlex Hand  
 
-## Basic Information
+## Basic Information  
+Manufacturer: RightHand Labs  
+No of fingers: 3  
+Degrees of Freedom: 4 (1 for 2 fingers rotation, 3 for each of fingers)  
+
 
   
 ## Getting the model 
