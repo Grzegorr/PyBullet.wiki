@@ -13,6 +13,8 @@ The two models were connected by deleting links and joints that build the grippe
 
 ## Known Issues:  
 
+The Hand is modelled with a single joint per finger, so the fingers dont bend.
+
 ## Joint names,types and indexes 
 Legend:
 0 - JOINT_REVOLUTE  
