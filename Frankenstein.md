@@ -2,6 +2,10 @@
 ## Basic Information  
 [[Franka Panda Arm]] with its gripper detached, and [[ReFlex Hand]] attached on its place.
 
+Final model has 27 joints(some fixed).  
+7 joints(indexes 0-6) are panda's revolute joint
+index 8 joints is fixed connection with the hand(fixed joint)
+
   
 ## Getting the model
 The two models were connected by deleting links and joints that build the gripper of the panda arm and connecting it to the base of the ReFlex Hand. Fixeed joint between 'link_8' of panda arm and 'shell' link of the ReFlex Hand was added.
