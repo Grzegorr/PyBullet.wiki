@@ -6,7 +6,11 @@ Final model has 27 joints(some fixed).
 7 joints(indexes 0-6) - panda's revolute joint  
 index 8 joint - fixed connection with the hand(fixed joint) 
 10,16 joints - "spreading fingers" joints, there are not independent.
-11,17,22 - joints connecting fingers to the palm
+11,17,22 - joints connecting fingers to the palm  
+
+  
+Usefull info:  
+The yellowish parts are called 'finger_x_flex_link'
 
 
   
