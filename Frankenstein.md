@@ -1,6 +1,6 @@
 # Frankenstein  
 ## Basic Information  
-[[Franka Panda Arm]] with its gripper detached, and [[ReFlex Hand]] attached on its place.
+[[Franka Panda Arm]] with its gripper detached, and [[ReFlex Hand]] attached on its place, and can be controlled by class [[Grasping]].
 
 Final model has 27 joints(some fixed).  
 7 joints(indexes 0-6) are panda's revolute joint  
