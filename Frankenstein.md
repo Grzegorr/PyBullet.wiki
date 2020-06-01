@@ -11,6 +11,7 @@ index 8 joint - fixed connection with the hand(fixed joint)
   
 Usefull info:  
 The yellowish parts are called 'finger_x_flex_link'
+The links called 'distal_x_pad' are just a coating, do not consider as a separate section of a finger
 
 
   
