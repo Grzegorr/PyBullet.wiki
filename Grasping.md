@@ -20,8 +20,11 @@ G = Grasp(p,Id)
 
 
 ## Finger spreading  
-
-
+On one side of the hand there is two fingers, and the angle between then can be adjusted. There is a method for it in 'Grasping' class. The argument is an angle by which every finger will move from its original position, so 0 deg for fingers together, 90 deg for fingers completely spread. Example code:  
+```
+G = Grasp(p,TheArm)  
+G.spreadFingers(90)  
+```
 
 
 
