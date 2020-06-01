@@ -3,9 +3,11 @@
 [[Franka Panda Arm]] with its gripper detached, and [[ReFlex Hand]] attached on its place, and can be controlled by class [[Grasping]].
 
 Final model has 27 joints(some fixed).  
-7 joints(indexes 0-6) are panda's revolute joint  
-index 8 joints is fixed connection with the hand(fixed joint)  
-rest of the joints are robotic hand joints
+7 joints(indexes 0-6) - panda's revolute joint  
+index 8 joint - fixed connection with the hand(fixed joint) 
+10,16 joints - "spreading fingers" joints, there are not independent.
+11,17,22 - joints connecting fingers to the palm
+
 
   
 ## Getting the model
