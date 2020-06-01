@@ -1,5 +1,5 @@
 ## Grasping Class
-'Grasping' is located in 'Grasping' script. It takes PyBullet client and ArmId as inputs. Simplest code:  
+'Grasping' is located in 'Grasping' script. It takes PyBullet client and ID of the arm as inputs. Simplest code:  
 ```
 import pybullet as p
 import pybullet_data
