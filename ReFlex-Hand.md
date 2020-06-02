@@ -20,3 +20,17 @@ The resulting urdf file is stored in the top level of model folder, whiles all t
 ```
 <mesh filename="package://meshes/base_link_coll.stl"/>
 ```
+
+## Tactile sensors  
+Originally the model was used for proximity sensing. Therefore, the revolute joints with zero max efforts were used. These joints were changed to fixed joints.
+
+
+
+
+
+
+
+
+
+
+
