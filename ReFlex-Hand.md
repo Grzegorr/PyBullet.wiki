@@ -18,5 +18,5 @@ rosrun xacro xacro --inorder -o model.urdf model.urdf.xacro
 The resulting urdf file is stored in the top level of model folder, whiles all the CAD produced objects are store in 'meshes' folder. Addresses of the .STL files needed to be changed in following format:
 
 ```
-<mesh filename="package://meshes/base_link_coll.STL"/>
+<mesh filename="package://meshes/base_link_coll.stl"/>
 ```
