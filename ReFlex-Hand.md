@@ -22,7 +22,9 @@ The resulting urdf file is stored in the top level of model folder, whiles all t
 ```
 
 ## Tactile sensors  
-Originally the model was used for proximity sensing. Therefore, the revolute joints with zero max efforts were used. These joints were changed to fixed joints.
+Originally the model was used for proximity sensing. Therefore, the revolute joints with zero max efforts were used. These joints were changed to fixed joints.  
+  
+For each of these joint the torque sensing needs to be enabled.
 
 
 
