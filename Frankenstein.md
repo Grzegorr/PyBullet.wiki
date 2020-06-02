@@ -5,6 +5,12 @@
 Final model has 61 joints(some fixed between parts and for sensing).  
 7 joints(indexes 0-6) - panda's revolute joint  
 index 8 joint - fixed connection with the hand(fixed joint)  
+indexes 16 - 19 - finger 1, distal sensors  
+indexes 22 - 26 - finger 1, proximal sensors  
+indexes 33 - 36 - finger 2, distal sensors  
+indexes 39 - 43 - finger 2, proximal sensors  
+indexes 49 - 52 - finger 3, distal sensors  
+indexes 55 - 59 - finger 3, proximal sensors  
 
   
 ## Getting the model
