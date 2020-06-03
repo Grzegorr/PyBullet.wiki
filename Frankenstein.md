@@ -11,7 +11,7 @@ indexes 33 - 36 - finger 2, distal sensors
 indexes 39 - 43 - finger 2, proximal sensors  
 indexes 49 - 52 - finger 3, distal sensors  
 indexes 55 - 59 - finger 3, proximal sensors  
-indexes 10,27 - spreading fingers
+indexes 10,27 - spreading fingers, called 'preshape_1'
 
   
 ## Getting the model
