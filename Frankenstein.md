@@ -12,6 +12,7 @@ indexes 39 - 43 - finger 2, proximal sensors
 indexes 49 - 52 - finger 3, distal sensors  
 indexes 55 - 59 - finger 3, proximal sensors  
 indexes 10,27 - spreading fingers, called 'preshape_x'
+indexes 11,28,44 - proximal joints
 
   
 ## Getting the model
