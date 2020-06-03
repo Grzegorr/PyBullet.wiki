@@ -9,6 +9,8 @@ Degrees of Freedom: 4 (1 for 2 fingers rotation, 3 for each of fingers)
 
 ## Hand structure  
   
+![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/hand_struc.png)
+  
 ## Getting the model  
   
 The model was extracted from the package made by PhD student Mabel Zhang, accessible at https://github.com/mabelzhang/tactile_triangles . The xarco.urdf file was transfered to urdf file by command
