@@ -64,6 +64,10 @@ for i in range (0,200000):
     p.stepSimulation()
     time.sleep(1./240.)
 ```
+  
+## turnSensorsOn()  
+This function is used to enable torque sensing is specified joints. It's run when initializing Grasping. REMEMBER: sensing needs to be enabled before reading forces in joints!
+   
 
 ## Stiff finger hand closing  
 Closing the hand can be done with 'Grasping' class from 'Grasping' script. Argument taken is angle in degrees. The convention is **0 deg for open hand, 180 deg for closed hand**. Position control with maximum speed of 1 is used. Example code:  
