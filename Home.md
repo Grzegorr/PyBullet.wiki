@@ -1,3 +1,13 @@
+## Developed Classes  
+[[Grasping]]  
+[[Interface]]  
+
+## Results  
+[[Tactile Sensing MVP]]
+
+## Simulator:
+[[Simulator CheatSheet]]
+
 ## Robot Models:  
 [[Franka Panda Arm]]  
 [[ReFlex Hand]]  
@@ -8,10 +18,4 @@
 [[(Old) ReFlex Hand]]  
 [[(Old) Frankenstein]]  
 
-## Developed Classes  
-[[Grasping]]  
-[[Interface]]  
-
-## Simulator:
-[[Simulator CheatSheet]]
 
