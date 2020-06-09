@@ -36,3 +36,31 @@ Closing the hand can be done with 'Grasping' class from 'Grasping' script. Argum
 G = Grasp(p,TheArm)  
 G.stiffFingerClosePosition(90)  
 ```
+  
+
+## closeHandTorques()/openHandorques()  
+This function is used to close and open hand with torque control. It uses torques predefined inside the function. It also takes care of disable VELOCITY/POSITION control, as needed for torque control in pyBullet(look quickstart guide). **The function must be used on every step of the simulation, as it applies torque only at given step.**  
+Example Code:
+```
+for i in range (0,200000):
+    if i % 5000 <= 2500:
+        G.closeHandTorques()
+    if i % 5000 > 2500:
+        G.openHandTorques()
+    p.stepSimulation()
+    time.sleep(1./240.)
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
