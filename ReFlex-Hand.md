@@ -8,8 +8,10 @@ No of fingers: 3
 Degrees of Freedom: 4 (1 for 2 fingers rotation, 3 for each of fingers)  
 
 ## Hand structure  
+This part is mainly to be use as cheatsheet for naming conventions.  
   
 ![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/hand_struc.png)
+![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/ReFlexHand.png)
   
 ## Getting the model  
   
