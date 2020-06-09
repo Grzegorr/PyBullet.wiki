@@ -8,6 +8,9 @@
 [[(Old) ReFlex Hand]]  
 [[(Old) Frankenstein]]  
 
+## Developed Classes  
+[[Grasping]]  
+[[Interface]]  
 
 ## Simulator:
 [[Simulator CheatSheet]]
