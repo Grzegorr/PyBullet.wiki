@@ -38,8 +38,12 @@ On one side of the hand there is two fingers, and the angle between then can be 
 G = Grasp(p,TheArm)  
 G.spreadFingers(90)  
 ```
-
-
+  
+## Reading sensor output  
+**readTactile()** is used to read out outputs of the tactile sensors in organized order. The output is 6 arrays - one for each proximal and distal part of the finger. Each entry is a readout of force in a fixed joint connecting the pad to the finger. The output is organised as shown below. More on sensor placement and naming convention in [[ReFlex Hand]].
+```
+return proximal1, proximal2, proximal3, distal1, distal2, distal3
+```
 
 
 ## Stiff finger hand closing  
