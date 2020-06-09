@@ -44,7 +44,26 @@ G.spreadFingers(90)
 ```
 return proximal1, proximal2, proximal3, distal1, distal2, distal3
 ```
+Example use, together with using it for interface update(interface can be skipped, it is just for graphica representation):  
+```
+import pybullet as p
+from Grasping import Grasping as Grasp
 
+G = Grasp(p,TheArm)
+I = Interface.Interface()
+for i in range (0,200000):
+    if i % 20 == 0:
+        proximal1, proximal2, proximal3, distal1, distal2, distal3 = G.readTactile()
+        I.updateWindow(proximal1, proximal2, proximal3, distal1, distal2, distal3)
+    if i % 5000 <= 2500:
+        G.closeHandTorques()
+        G.spreadFingers(60)
+    if i % 5000 > 2500:
+        G.openHandTorques()
+        G.spreadFingers(60)
+    p.stepSimulation()
+    time.sleep(1./240.)
+```
 
 ## Stiff finger hand closing  
 Closing the hand can be done with 'Grasping' class from 'Grasping' script. Argument taken is angle in degrees. The convention is **0 deg for open hand, 180 deg for closed hand**. Position control with maximum speed of 1 is used. Example code:  
