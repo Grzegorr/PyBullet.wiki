@@ -2,5 +2,15 @@ This is a class which is build to display current forces measured by tactile sen
 ![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/InterfaceExample.png)
 
 ## Updating window
-Updating can be done by using **updateWindow(...)** method. The inputs are exactly as these coming from the method reading sensors from grasping package, therefore it is recommended to use them together. Example use: 
+Updating can be done by using **updateWindow(...)** method. The inputs are exactly as these coming from the method reading sensors from grasping package, therefore it is recommended to use them together. Example use:  
+```
+G = Grasp(p,TheArm)
+I = Interface.Interface()
+
+#Run the simulation
+for i in range (0,200000):
+    if i % 20 == 0:
+        proximal1, proximal2, proximal3, distal1, distal2, distal3 = G.readTactile()
+        I.updateWindow(proximal1, proximal2, proximal3, distal1, distal2, distal3)
+```
   
