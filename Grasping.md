@@ -4,6 +4,7 @@
 import pybullet as p
 import pybullet_data
 import pybullet_robots.panda.panda_sim as panda_sim
+from Grasping import Grasping as Grasp
 
 #Connet to the API
 physicsClient = p.connect(p.GUI)
