@@ -1,0 +1,1 @@
+It is an equivalent of Grasping which acts on the movable joints of Franka Arm.
