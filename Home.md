@@ -1,7 +1,8 @@
 ## Developed Classes  
 [[Grasping]]  
 [[Interface]]  
-
+[[ArmController]]  
+  
 ## Results  
 [[Results 1 - Tactile Sensing MVP]]
 
