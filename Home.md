@@ -4,7 +4,7 @@
 [[ArmController]]  
   
 ## Results  
-[[Results 1 - Tactile Sensing MVP]]
+[[Results 1 Tactile Sensing MVP]]
 
 ## Simulator:
 [[Simulator CheatSheet]]
