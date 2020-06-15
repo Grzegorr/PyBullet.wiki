@@ -4,7 +4,8 @@
 [[ArmController]]  
   
 ## Results  
-[[Results 1 Tactile Sensing MVP]]
+[[Results 1 Tactile Sensing MVP]]  
+[[Results 2 Inverse Kinematics MVP]]
 
 ## Simulator:
 [[Simulator CheatSheet]]
