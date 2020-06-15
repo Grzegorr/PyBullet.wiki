@@ -9,3 +9,6 @@ Example output when item not grasped
   
 Example output when the item is grasped
 ![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/ReFlex_ForcesGrasp.png)
+  
+## Known Issues  
+It depends on functions which were developed after documenting result, therefore script may not work or give different results. 
