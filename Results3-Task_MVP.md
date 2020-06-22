@@ -1,0 +1,1 @@
+The MVP of an example task done by the robotic arm. Position control is used.
