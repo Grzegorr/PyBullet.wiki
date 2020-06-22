@@ -6,6 +6,7 @@
 ## Results  
 [[Results 1 Tactile Sensing MVP]]  
 [[Results 2 Inverse Kinematics MVP]]
+[[Results3 Task_MVP]]
 
 ## Simulator:
 [[Simulator CheatSheet]]
