@@ -11,7 +11,7 @@
 
 ## Dataset:  
 [[Setup]]  
-[[Idea and Structure]]  
+[[Dataset Idea and Structure]]  
 [[Task]]
 
 ## Simulator:  
