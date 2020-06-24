@@ -48,7 +48,7 @@ Tasks/PayloadHitTable.npy
 Tasks/SuccessfulLift.npy   
 Tasks/FailedLift.npy
 ```
-Any of these can be directly loaded into script described in [[Results 4 AutoTask_MAVP]]. 
+Any of these can be directly loaded into script described in [[Results 4 AutoTask_MVP]]. 
 
 ### "Hit" Tasks  
 Tasks with keyword "Hit" are to check if unwanted collision flag is raised before grasp failure flag. 
