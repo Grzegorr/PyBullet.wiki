@@ -20,7 +20,7 @@ indexes 13,30,46 - distal joints
 The two models were connected by deleting links and joints that build the gripper of the panda arm and connecting it to the base of the ReFlex Hand. Fixeed joint between 'link_8' of panda arm and 'shell' link of the ReFlex Hand was added.  
   
 ## End Effector  
-Artificial end effector was added to ease aiming the hand while using inverse kinematics. It is marked as a red sphere sticking out of the palm of the hand. **Its body index is 61.** The sphere is massless and has no collision box.
+Artificial end effector was added to ease aiming the hand while using inverse kinematics. It is marked as a red sphere sticking out of the palm of the hand. **Its body index is 60.** The sphere is massless and has no collision box. Its orientation and velocity is used as estimation of these values for the payload. 
 
 ## Known Issues:  
 
