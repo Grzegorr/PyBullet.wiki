@@ -1,4 +1,6 @@
 # Frankenstein  
+![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/Frankenstein.png) 
+  
 ## Basic Information  
 [[Franka Panda Arm]] (controlled using [[ArmController]]) with its gripper detached, and [[ReFlex Hand]] attached on its place(controlled by class [[Grasping]]).
 
