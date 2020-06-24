@@ -31,6 +31,10 @@ Example code for loading:
 task = np.load("Tasks/PayloadHitTable.npy", allow_pickle = True) 
 ```
   
+### Collision Detection  
+Collisions may cause a fail of the grasp not corresponding to accelerations coming from the movement of the arm. It may include arm colliding with itself, table or floor, or payload colliding with any of these objects. Therefore, at each simulation step two flags are computed - unwanted collision flag and grasp failure flag. If the unwanted collision flag is raised earlier then grasp flag, the task is considered as faulty and not to be included in dataset. [[]] is showing MVP of this system.  
+
+
 ## Test Tasks  
   
 ## Procedurally Generated Tasks  
