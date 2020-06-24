@@ -1,1 +1,1 @@
-The MVP of an example task done by the robotic arm. Position control is used.
+The MVP showing a robotic arm picking up a cylinder, and moving it around, based on pre defined set of hotkeys. No support for performing various tasks and delicate control of acceleration of the arm is added. Tactile information can be plotted in real time.
