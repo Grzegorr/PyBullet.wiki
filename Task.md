@@ -33,9 +33,13 @@ task = np.load("Tasks/PayloadHitTable.npy", allow_pickle = True)
   
 ### Collision Detection  
 Collisions may cause a fail of the grasp not corresponding to accelerations coming from the movement of the arm. It may include arm colliding with itself, table or floor, or payload colliding with any of these objects. Therefore, at each simulation step two flags are computed - unwanted collision flag and grasp failure flag. If the unwanted collision flag is raised earlier then grasp flag, the task is considered as faulty and not to be included in dataset. [[Results 4 AutoTask_MVP]] is showing MVP of this system.  
-**Carefull - it is dependent on loading objects in order shown in [[Results 4 AutoTask_MVP]], as hard coded values are used for objects ID**
+**Carefull - it is dependent on loading objects in order shown in [[Results 4 AutoTask_MVP]], as hard coded values are used for objects ID**  
+  
+### Acceleration control  
+While no direct way to control acceleration, and hence inertial force is implemented, it is varied by by adjustment of other inputs. This is due to the fact that torque control is hard to implement, requires very good model of the arm, and makes the movements dependent on payload. The acceleration is adjusted indirectly by max speed, target speed, and PD gains, which control the position of the arm. 
 
 
 ## Test Tasks  
+Few test tasks were manually coded   
   
 ## Procedurally Generated Tasks  
