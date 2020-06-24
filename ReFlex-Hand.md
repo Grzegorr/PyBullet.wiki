@@ -12,7 +12,7 @@ This part is mainly to be use as cheatsheet for naming conventions.
   
 ![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/hand_struc.png)  
   
-![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/ReFlexHand.png)
+![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/ReFlexHand.jpg)
   
 ## Getting the model  
   
