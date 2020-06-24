@@ -40,6 +40,17 @@ While no direct way to control acceleration, and hence inertial force is impleme
 
 
 ## Test Tasks  
-Few test tasks were manually coded   
+Few test tasks were manually coded to test and demonstrate capability of correct data gathering. The location and names of the arrays, in respect to the repository is:  
+```
+Tasks/ArmHitFloor.npy         
+Tasks/ArmHitTable.npy        
+Tasks/PayloadHitTable.npy      
+Tasks/SuccessfulLift.npy   
+Tasks/FailedLift.npy
+```
+Any of these can be directly loaded into script described in [[Results 4 AutoTask_MAVP]]. 
+
+### "Hit" Tasks  
+Tasks with keyword "Hit" are to check if unwanted collision flag is raised before grasp failure flag. 
   
 ## Procedurally Generated Tasks  
