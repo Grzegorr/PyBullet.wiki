@@ -7,6 +7,7 @@
 [[Results 1 Tactile Sensing MVP]]  
 [[Results 2 Inverse Kinematics MVP]]  
 [[Results 3 Task_MVP]]
+[[Results 4 AutoTask_MVP]]
 
 ## Dataset:  
 [[Idea and Structure]]
