@@ -1,5 +1,5 @@
 ## Task Structure
-Task is an array of waypoints, where each of the waypoints is an array of values which specifies next move of the arm.  
+Task is an array of waypoints, where each of the waypoints is an array of values which specifies next move of the arm. These are used to generate dataset of tactile readings, grasp failure ground truth and data for physical model.   
 
 ### Array structure
 The structure of the task is:  
@@ -8,11 +8,12 @@ The structure of the task is:
 ```
 The structure of waypoint array is:  
 ```
-[startStep, position, orientation]
+[startStep, position, orientation, targetVelocity, maxVelocity, velocityGain, positionGaing]
 ```
-startStep - simulation step defining when the action should start, **first one shpuld start not earlier then step 6500, to allow time for grabbing the object** 
-position - in world coordinates
-
+startStep - simulation step defining when the action should start, **first one shpuld start not earlier then step 6500, to allow time for grabbing the object**  
+position - in world coordinates  
+orientation - quaternion, recommended to use pybullet.getQuaternionFromEuler([ , , ])  
+rest - look in Quickstart Guide for arm position control
 
 
 ### Storage
