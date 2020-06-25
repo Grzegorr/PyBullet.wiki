@@ -12,7 +12,7 @@
 ## Dataset:  
 [[Setup]]  
 [[Dataset Idea and Structure]]  
-[[Task]]
+[[Tasks]]
 
 ## Simulator:  
 [[Simulator CheatSheet]]
