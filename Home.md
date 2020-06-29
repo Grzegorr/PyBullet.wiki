@@ -2,6 +2,9 @@
 [[Grasping]]  
 [[Interface]]  
 [[ArmController]]  
+
+## Physical Model
+[[Physical Model]]
   
 ## Results  
 [[Results 1 Tactile Sensing MVP]]  
