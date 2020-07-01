@@ -19,6 +19,7 @@
 
 ## Simulator:  
 [[Simulator CheatSheet]]
+[[Tools Cheatsheet]]
 
 ## Robot Models:  
 [[Franka Panda Arm]]  
