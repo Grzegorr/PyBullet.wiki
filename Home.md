@@ -17,8 +17,8 @@
 [[Dataset Idea and Structure]]  
 [[Tasks]]
 
-## Simulator:  
-[[Simulator CheatSheet]]
+## Simulator and Coding:  
+[[Simulator CheatSheet]]  
 [[Tools Cheatsheet]]
 
 ## Robot Models:  
