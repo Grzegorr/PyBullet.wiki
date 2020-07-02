@@ -11,7 +11,7 @@ The angle convention is shown below:
 ![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/CartesianToSpherical.png)
 Equations Cartesian to Spherical:  
 ![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/CartesianToSpherical2.png)
-Equations Spheriacal to Cartesian:
+Equations Spheriacal to Cartesian, **BUT SWAP ANGLES AROUND DUE TO USING PHYSICS CONVENTION**:
 ![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/CartesianToSpherical3.png)
 
 ## Calibration
