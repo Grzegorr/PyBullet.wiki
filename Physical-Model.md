@@ -8,11 +8,11 @@ The acceleration and orientation of the load is estimated from the orientation a
   
 ## Polar to Cartesian translation  
 The angle convention is shown below:  
-![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/CartesianToSpherical.png)
+![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/CartesianToSpherical.png)  
 Equations Cartesian to Spherical:  
-![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/CartesianToSpherical2.png)
+![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/CartesianToSpherical2.png)  
 Equations Spheriacal to Cartesian, **BUT SWAP ANGLES AROUND DUE TO USING PHYSICS CONVENTION**:
-![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/CartesianToSpherical3.png)
+![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/CartesianToSpherical3.png)  
 
 ## Calibration
 Calibration is done to find a threshold 
