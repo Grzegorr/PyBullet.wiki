@@ -7,12 +7,12 @@ Calibration Pose
 ![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/CalibrationPose.PNG)
 
 Facing Flat Circle   
-
+![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/FacingFlatAccl_Calibration_cylinder.png)
 
 Facing Edge Circle  
 ![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/FacingEdgeAccl_Calibration_cylinder.png)
 
 Horizontal Circle  
-
+![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/HorizontalAccl_Calibration_cylinder.png)
   
 ## Known Issues  
