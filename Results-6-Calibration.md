@@ -9,8 +9,8 @@ Calibration Pose
 Facing Flat Circle   
 
 
-Facing Ege Circle  
-
+Facing Edge Circle  
+![](https://github.com/Grzegorr/PyBullet/blob/master/wiki_pics/FacingEdgeAccl_Calibration_cylinder.png)
 
 Horizontal Circle  
 
