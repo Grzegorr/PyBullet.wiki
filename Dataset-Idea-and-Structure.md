@@ -14,7 +14,8 @@ dataset = [proximal1, proximal2, proximal3, distal1, distal2, distal3,
                    unwantedCollisionFlag, failFlag,
                    payloadOrientation, payloadVelocity, payloadAcceleration,
                    tasks,
-                   ifTaskOK
+                   ifTaskOK,
+                   forceInGraspFOR
                    ]
 ```
 
