@@ -1,4 +1,9 @@
-
+Results 500 epochs:  
+TP: 116  
+FP: 1355  
+TN: 2446  
+FN: 82  
+FScore: 0.1390053924505692 
 
 
 
