@@ -8,6 +8,7 @@ FScore: 0.0
 
 
 
+
 ![](https://github.com/Grzegorr/PyBullet/blob/master/AAA_NewTake/4_UpToFail/trainingHistory.png)
 
 
