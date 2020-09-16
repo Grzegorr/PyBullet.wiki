@@ -10,6 +10,7 @@
 [[Single Point Position Difference(Aggressive)]]  
 [[Single Point Pose Difference(Aggressive)]]  
 [[Single Point Only After Fail(Aggressive)]]  
+[[DOWNSAMPLED Single Point Only After Fail(Aggressive)]]  
   
   
 ## Developed Classes  
