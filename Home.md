@@ -1,4 +1,4 @@
-## Feed Forward NN Story
+## All models Story
 [[FF Story]]  
 
 ## New Take Results  
