@@ -12,6 +12,8 @@
 [[Single Point(Aggressive)]]  
 [[Single Point Position Difference(Aggressive)]]  
 [[Single Point Pose Difference(Aggressive)]]  
+[[Single Point Pose Difference(Aggressive)TactileOnly]]  
+[[Single Point Pose Difference(Aggressive)TrajectoryOnly]]  
 [[Single Point Only After Fail(Aggressive)]]  
 [[DOWNSAMPLED Single Point Only After Fail(Aggressive)]]  
   
