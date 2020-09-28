@@ -1,3 +1,6 @@
+## Feed Forward NN Story
+[[FF Story]]  
+
 ## New Take Results  
 ### Old dataset  
 [[Single Point]]  
