@@ -1,4 +1,4 @@
-### 1. FF is able to detect grasp failure, based on primary tactile information.  
+### 1. FF is able to (at least) detect grasp failure, based on full information.  
   
 PROOF:  
 When fed all the trajectoryies waypoint by waypoint , the network is really good at sorting them into grasp/fail categories (Accuracy = 0.954, Fscore = 0.949)  
