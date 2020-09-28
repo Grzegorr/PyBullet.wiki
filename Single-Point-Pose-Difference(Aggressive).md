@@ -1,4 +1,4 @@
-Results 500 epochs:  
+Results 500 epochs(Unseen Validation Set):  
 TP: 4712  
 FP: 133  
 TN: 5981  
