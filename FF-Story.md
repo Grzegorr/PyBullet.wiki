@@ -5,3 +5,6 @@ When fed all the trajectoryies waypoint by waypoint , the network is really good
 [[Single Point Pose Difference(Aggressive)]]  
 Constraint: 
 This can be done only by detecting failure that already happened, since most entries are no failure or already failed before. Therefore futrher investigation is made.
+
+### 2. Is majority of this information learned from trajectory or from tactile information?  
+To test it, the previous experiment was done for either only tactile information and only trajectory information.
