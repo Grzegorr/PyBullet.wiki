@@ -8,3 +8,6 @@ This can be done only by detecting failure that already happened, since most ent
 
 ### 2. Is majority of this information learned from trajectory or from tactile information?  
 To test it, the previous experiment was done for either only tactile information and only trajectory information.
+Most information is indeed in tactile information - when trained only on trajectory result is (), and on tactile only is ().
+[[Single Point Pose Difference(Aggressive)TactileOnly]]  
+[[Single Point Pose Difference(Aggressive)TrajectoryOnly]]
