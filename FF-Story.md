@@ -10,4 +10,8 @@ This can be done only by detecting failure that already happened, since most ent
 To test it, the previous experiment was done for either only tactile information and only trajectory information.
 Most information is indeed in tactile information - when trained only on trajectory result is (), and on tactile only is ().
 [[Single Point Pose Difference(Aggressive)TactileOnly]]  
-[[Single Point Pose Difference(Aggressive)TrajectoryOnly]]
+[[Single Point Pose Difference(Aggressive)TrajectoryOnly]]  
+So tactile is used - prediction should use trajectory only.
+
+### 3. Test the FF prediction on a balanced datasets on the current time step. 
+It can be done on a balanced dataset of timesteps on which failure happens, and these before a failure. Results: 
