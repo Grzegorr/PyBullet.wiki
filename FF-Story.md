@@ -15,5 +15,5 @@ So tactile is used - prediction should use trajectory only, so FF should be bad 
 
 ### 3. Test the FF prediction on a balanced datasets on the current time step. 
 It can be done on a balanced dataset of timesteps on which failure happens, and these before a failure. Results(FScore: 0.573 Accuracy: 0.553)  
-
+[[DOWNSAMPLED Single Point Only After Fail(Aggressive)]]  
 It is done on downsampled data, but strongly suggests that its not likely to be learned.
