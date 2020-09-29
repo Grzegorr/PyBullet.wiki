@@ -16,6 +16,7 @@
 [[Single Point Pose Difference(Aggressive)TrajectoryOnly]]  
 [[Single Point Only After Fail(Aggressive)]]  
 [[DOWNSAMPLED Single Point Only After Fail(Aggressive)]]  
+[[UPSAMPLED Single Point Only After Fail(Aggressive)]] 
   
   
 ## Developed Classes  
