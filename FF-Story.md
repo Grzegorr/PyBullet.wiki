@@ -8,7 +8,7 @@ This can be done only by detecting failure that already happened, since most ent
 
 ### 2. Is majority of this information learned from trajectory or from tactile information?  
 To test it, the previous experiment was done for either only tactile information and only trajectory information.
-Most information is indeed in tactile information - when trained only on trajectory result is (), and on tactile only is ().  
+Most information is indeed in tactile information - when trained only on trajectory result is (FScore: 0.674 Accuracy: 0.689), and on tactile only is (FScore: 0.954 Accuracy: 0.959).  
 [[Single Point Pose Difference(Aggressive)TactileOnly]]  
 [[Single Point Pose Difference(Aggressive)TrajectoryOnly]]  
 So tactile is used - prediction should use trajectory only, so FF should be bad at prediction.
