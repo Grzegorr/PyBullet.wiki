@@ -1,0 +1,1 @@
+For upsampling, all waypoints which did not fail are used and additional copies of failing waypoints are used.
