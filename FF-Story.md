@@ -24,11 +24,23 @@ The results are (FScore: 0.582 Accuracy: 0.627), so the larger data made by upsa
 ### 4. Now it is time to try predict in future,  
  the only thing it could be done with FF network is by extending the input for more trajectory information or by shifting the tactile information.  
 
-Results T-1:
+Results T-1:  
+TP: 3160  
+FP: 1726  
+TN: 3978  
+FN: 2544  
+FScore: 0.5967894239848914  
+Accuracy: 0.6257012622720898  
 
-Results T-2:
+Results T-2:  
+TP: 2972  
+FP: 1857  
+TN: 3533  
+FN: 2417  
+FScore: 0.5817185359170092  
+Accuracy: 0.6034882642174598 
 
-Results T-3:
+Results T-3:  
 TP: 2843  
 FP: 1834  
 TN: 3247  
@@ -36,7 +48,7 @@ FN: 2237
 FScore: 0.5827610945987496  
 Accuracy: 0.5993504576321228  
 
-Results T-4:
+Results T-4:  
 TP: 2752  
 FP: 1750  
 TN: 3028  
