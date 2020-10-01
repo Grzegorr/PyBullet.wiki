@@ -29,6 +29,12 @@ Results T-1:
 Results T-2:
 
 Results T-3:
+TP: 2843  
+FP: 1834  
+TN: 3247  
+FN: 2237  
+FScore: 0.5827610945987496  
+Accuracy: 0.5993504576321228  
 
 Results T-4:
 TP: 2752  
